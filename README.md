@@ -13,8 +13,8 @@ Simulation study in R. It asks whether non-compartmental analysis (NCA) with the
 ## Files
 - `cetuximab_nca_dose_proportionality.R`: the whole simulation. Set `run <- 2` (primary) or `run <- 1` (sensitivity) near the top; seed 2026. Needs R, rxode2 and tidyverse.
 - `PROTOCOL.md`: written 6 December 2026 before the first run, with one dated amendment (below). Not registered in a public registry.
-- `outputs/`: result tables and session information for both runs (`cetuximab_beta_summary_run*.csv`, `cetuximab_by_dose_run*.csv`).
-- `figures/`: Figure 1 of the manuscript.
+- The result tables and session information are in the repository root: cetuximab_beta_summary_run*.csv, cetuximab_by_dose_run*.csv and sessionInfo_cetuximab_run*.txt.
+- `figure1_cetuximab_nca.png`: Figure 1 of the manuscript.
 
 ## Two runs
 Run 1 converted the published between-subject CVs with sqrt(log(1 + CV^2)), which understates the variability of Q and V2. After reading the full paper (Table II footnote: %CV = sqrt(omega^2) x 100), run 2 uses a standard deviation equal to the CV. Run 2 is the primary analysis; run 1 gave very similar results.
