@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Dose-proportionality assessment by NCA for an antibody with saturable elimination: simulation code, protocol and results (cetuximab model)"
+type: software
+authors:
+  - family-names: "Sivakumar"
+    given-names: "Raksana"
+    orcid: "https://orcid.org/0009-0001-0282-2521"
+    affiliation: "JSS College of Pharmacy, JSS Academy of Higher Education and Research, Ooty, India"
+version: 1.0.0
+date-released: 2026-12-06
+license: MIT
+repository-code: "https://github.com/raksanasivakumar-web/cetuximab-nca-dose-proportionality"
